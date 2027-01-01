@@ -1,0 +1,1802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ================================================= -->
+    <!-- WEBSITE METADATA                                  -->
+    <!-- ================================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Abraham Akuoko">
+
+    <meta name="description"
+        content="Journal articles and conference presentations
+        by Abraham Akuoko.">
+
+    <title>Publications and Presentations | Abraham Akuoko</title>
+
+
+    <!-- ================================================= -->
+    <!-- SHARED CSS STYLESHEET                             -->
+    <!-- ================================================= -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- ================================================= -->
+    <!-- SHARED JAVASCRIPT                                 -->
+    <!-- ================================================= -->
+
+    <script src="js/script.js" defer></script>
+
+</head>
+
+
+<body id="top">
+
+
+    <!-- ================================================= -->
+    <!-- HEADER AND MAIN NAVIGATION MENU                   -->
+    <!-- ================================================= -->
+
+    <header class="site-header">
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="cv.html">
+                CV
+            </a>
+
+            <a href="publications.html" aria-current="page">
+                Publications/ Presentations
+            </a>
+
+            <a href="teaching.html">
+                Teaching/ Extension
+            </a>
+
+            <a href="blog.html">
+                Blog Posts/ Bulletins
+            </a>
+
+            <a href="gallery.html">
+                Gallery
+            </a>
+
+
+            <!-- ========================================= -->
+            <!-- LIGHT AND DARK MODE TOGGLE               -->
+            <!-- ========================================= -->
+
+            <button
+                type="button"
+                id="theme"
+                hidden
+                aria-label="Toggle color theme">
+
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    aria-hidden="true">
+
+
+                    <!-- Sun icon -->
+
+                    <g class="sun">
+
+                        <circle
+                            cx="12"
+                            cy="12"
+                            r="4" />
+
+                        <path
+                            d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5" />
+
+                    </g>
+
+
+                    <!-- Moon icon -->
+
+                    <path
+                        class="moon"
+                        d="M21 14A9.3 9.3 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z" />
+
+                </svg>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================================================= -->
+    <!-- MAIN WEBSITE CONTENT                              -->
+    <!-- ================================================= -->
+
+    <main>
+
+
+        <!-- ============================================= -->
+        <!-- PAGE HEADING                                  -->
+        <!-- ============================================= -->
+
+        <h1>Publications</h1>
+
+        <p>
+
+            You can also find my work on
+
+            <a href="https://scholar.google.com/citations?user=RWmZ4xUAAAAJ"
+                target="_blank"
+                rel="noopener">Google Scholar &nearr;</a>.
+
+        </p>
+
+
+        <!-- ============================================= -->
+        <!-- PUBLICATION FILTER BUTTONS                    -->
+        <!-- ============================================= -->
+
+        <div
+            id="filters"
+            role="group"
+            aria-label="Filter by publication type"
+            hidden>
+
+
+            <!-- All publications -->
+
+            <button
+                type="button"
+                data-filter="all"
+                aria-pressed="true">
+
+                All
+
+            </button>
+
+
+            <!-- Journal articles -->
+
+            <button
+                type="button"
+                data-filter="journal"
+                aria-pressed="false">
+
+                Journal Articles
+
+            </button>
+
+
+            <!-- Research reports -->
+
+            <button
+                type="button"
+                data-filter="report"
+                aria-pressed="false">
+
+                Research Reports
+
+            </button>
+
+
+            <!-- Conference presentations -->
+
+            <button
+                type="button"
+                data-filter="conference"
+                aria-pressed="false">
+
+                Conference Presentations
+
+            </button>
+
+        </div>
+
+
+        <!-- Automatically count matching publications -->
+
+        <p id="count" role="status"></p>
+
+
+        <!-- ================================================= -->
+        <!-- PUBLICATIONS AND PRESENTATIONS ARCHIVE            -->
+        <!-- ================================================= -->
+
+        <!--
+
+            INSTRUCTIONS FOR ADDING NEW PUBLICATIONS
+
+            1. Copy an entire <li> block.
+            2. Assign a unique id.
+            3. Select the appropriate data-type.
+            4. Select the appropriate badge class.
+            5. Update the title, authors and journal.
+            6. Write the mini-abstract.
+            7. Update the DOI and document links.
+
+
+            AVAILABLE FILTER CATEGORIES
+
+            data-type="journal"
+            data-type="conference"
+            data-type="report"
+
+
+            AVAILABLE BADGE CLASSES
+
+            class="badge journal"
+            class="badge poster"
+            class="badge talk"
+            class="badge paper"
+            class="badge report"
+            class="badge review"
+            class="badge revision"
+            class="badge draft"
+
+        -->
+
+
+        <ol id="works" role="list">
+            <!-- ========================================= -->
+            <!-- 2027 JOURNAL ARTICLE                     -->
+            <!-- METAMITRON SAFETY IN SUGAR BEET          -->
+            <!-- UNDER REVIEW                             -->
+            <!-- ========================================= -->
+
+            <li data-type="journal" id="journal-2027-1">
+
+                <article>
+
+
+                    <!-- Publication status and year -->
+
+                    <p class="meta">
+
+                        <b class="badge review">
+                            Under review
+                        </b>
+
+                        <span>2027</span>
+
+                    </p>
+
+
+                    <!-- Article title -->
+
+                    <h2>
+
+                        <a href="#journal-2027-1">
+
+                            Evaluating Metamitron Safety
+                            in Sugar Beet
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Andrew R. Kniss, and
+                        Nevin C. Lawrence
+
+                    </p>
+
+
+                    <!-- Journal name -->
+
+                    <p class="venue">
+
+                        <i>
+                            Agrosystems, Geosciences
+                            &amp; Environment
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        We evaluated sugar beet tolerance
+                        to preemergence and early postemergence
+                        applications of metamitron based programs across
+                        Nebraska and
+                        Wyoming. We assessed crop injury,
+                        plant stand, and root yield to determine
+                        the effects of metamitron application
+                        timing on sugar beet safety.
+
+                    </p>
+
+
+                    <!-- Add DOI upon publication -->
+
+
+                    <!-- Add article PDF upon publication -->
+
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2027 CONFERENCE POSTER                    -->
+            <!-- WEED SCIENCE SOCIETY OF AMERICA           -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="wssa-2027">
+
+                <article>
+
+                    <!-- Presentation badge and year -->
+
+                    <p class="meta">
+
+                        <b class="badge poster">
+                            Conference poster
+                        </b>
+
+                        <span>
+                            February 2027 &middot; Upcoming
+                        </span>
+
+                    </p>
+
+
+                    <!-- Replace with final poster title -->
+
+                    <h2>
+
+                        <a href="#wssa-2027">
+
+                            67th Annual Meeting of the Weed
+                            Science Society of America
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+                        <strong>Abraham Akuoko</strong>
+                    </p>
+
+
+                    <!-- Conference location -->
+
+                    <p class="venue">
+                        <i>Denver, Colorado</i>
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        I will present a research poster at
+                        the WSSA annual meeting.
+
+                    </p>
+
+
+                    <!-- Add poster PDF when available -->
+
+                    <!--
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/posters/WSSA-2027.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Poster &nearr;
+
+                        </a>
+
+                    </div>
+
+                    -->
+
+                </article>
+
+            </li>
+
+
+
+            <!-- ========================================= -->
+            <!-- 2026 JOURNAL ARTICLE                      -->
+            <!-- CORN HERBICIDE ECONOMIC ANALYSIS          -->
+            <!-- ========================================= -->
+
+            <li data-type="journal" id="corn-rotation">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge journal">
+                            Journal article
+                        </b>
+
+                        <span>2026</span>
+
+                    </p>
+
+
+                    <!-- Publication title -->
+
+                    <h2>
+
+                        <a href="https://doi.org/10.1002/agg2.70456"
+                            target="_blank"
+                            rel="noopener">
+
+                            Economic analysis of diversified
+                            corn herbicide programs for weed
+                            management and rotation flexibility
+                            in western Nebraska
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Joshua W. A. Miranda,
+                        Nevin C. Lawrence
+
+                    </p>
+
+
+                    <!-- Journal name -->
+
+                    <p class="venue">
+
+                        <i>
+                            Agrosystems, Geosciences
+                            &amp; Environment
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        Which corn herbicide programs make
+                        economic sense for growers who want
+                        to plant dry edible beans or sugar
+                        beet in subsequent years? We compared
+                        chemical weed control options and their
+                        respective economic returns in
+                        western Nebraska.
+
+                    </p>
+
+
+                    <!-- DOI and manuscript buttons -->
+
+                    <div class="resources">
+
+
+                        <a class="resource"
+                            href="Documents/publications/Akuoko-et-al-2026-Corn-Economics.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Manuscript &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2026 JOURNAL ARTICLE                      -->
+            <!-- METAMITRON RATE OPTIMIZATION              -->
+            <!-- ========================================= -->
+
+            <li data-type="journal" id="metamitron-rate">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge journal">
+                            Journal article
+                        </b>
+
+                        <span>2026</span>
+
+                    </p>
+
+
+                    <!-- Publication title -->
+
+                    <h2>
+
+                        <a href="https://doi.org/10.1017/wet.2026.10113"
+                            target="_blank"
+                            rel="noopener">
+
+                            Optimization of metamitron rate
+                            applied preemergence to sugar beet
+                            for management of Palmer amaranth
+                            (<i>Amaranthus palmeri</i> S. Watson)
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Philip Westra,
+                        Andrew R. Kniss,
+                        Nevin Craig Lawrence
+
+                    </p>
+
+
+                    <!-- Journal name -->
+
+                    <p class="venue">
+                        <i>Weed Technology</i>
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        We identified an optimal rate of
+                        metamitron (with or without ethofumesate)
+                        sufficient for effective Palmer amaranth
+                        control in sugar beet. Maximum Palmer
+                        amaranth control was achieved at
+                        4 kg ai ha<sup>&minus;1</sup> with
+                        metamitron applied alone. Adding
+                        ethofumesate as a tank-mix partner
+                        reduced the metamitron rate
+                        (to 2.9 kg ai ha<sup>&minus;1</sup>)
+                        needed for effective control.
+                        However, the addition of ethofumesate
+                        did not improve Palmer amaranth control
+                        compared to metamitron applied alone.
+
+                    </p>
+
+
+                    <!-- Manuscript buttons -->
+
+                    <div class="resources">
+
+                        
+                        <a class="resource"
+                            href="Documents/publications/Akuoko-et-al-2026-Optimizing-Metamitron.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Manuscript &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2026 JOURNAL ARTICLE                      -->
+            <!-- METAMITRON EFFICACY                       -->
+            <!-- ========================================= -->
+
+            <li data-type="journal" id="metamitron-efficacy">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge journal">
+                            Journal article
+                        </b>
+
+                        <span>2026</span>
+
+                    </p>
+
+
+                    <!-- Publication title -->
+
+                    <h2>
+
+                        <a href="https://doi.org/10.1017/wet.2026.10099"
+                            target="_blank"
+                            rel="noopener">
+
+                            Efficacy of preemergence-applied
+                            metamitron to sugar beet in the
+                            western United States
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Andrew Kniss,
+                        Joel Felix,
+                        Clarke Alder,
+                        Nevin Lawrence
+
+                    </p>
+
+
+                    <!-- Journal name -->
+
+                    <p class="venue">
+                        <i>Weed Technology</i>
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        Field trials across Nebraska, Wyoming,
+                        and Oregon examined how well metamitron
+                        controlled weeds when applied before
+                        sugar beet emerged. Any treatment
+                        containing metamitron
+                        (5.6 kg ai ha<sup>&minus;1</sup> or more)
+                        provided effective control of Palmer
+                        amaranth, common lambsquarters, and
+                        redroot pigweed, but not kochia.
+
+                    </p>
+
+
+                    <!-- Manuscript buttons -->
+
+                    <div class="resources">
+
+
+                        <a class="resource"
+                            href="Documents/publications/Akuoko-et-al-2026-Metamitron-PRE.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Manuscript &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2026 JOURNAL ARTICLE                      -->
+            <!-- HERBICIDE-RESISTANT SUGAR BEET            -->
+            <!-- ========================================= -->
+
+            <li data-type="journal" id="resistant-beet">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge journal">
+                            Journal article
+                        </b>
+
+                        <span>2026</span>
+
+                    </p>
+
+
+                    <!-- Publication title -->
+
+                    <h2>
+
+                        <a href="https://doi.org/10.1017/wet.2025.10077"
+                            target="_blank"
+                            rel="noopener">
+
+                            Evaluating weed control in dicamba,
+                            glyphosate, and glufosinate-resistant
+                            sugar beet in the western United States
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Albert Adjesiwor,
+                        Joel Felix,
+                        Andrew Kniss,
+                        Nevin Lawrence
+
+                    </p>
+
+
+                    <!-- Journal name -->
+
+                    <p class="venue">
+                        <i>Weed Technology</i>
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        We compared herbicide programs in
+                        sugar beet resistant to three herbicides
+                        to evaluate weed control across western
+                        growing regions. Dicamba + glyphosate
+                        applied preemergence reduced common
+                        lambsquarters, redroot pigweed, and
+                        glyphosate-resistant kochia compared
+                        with glyphosate applied alone.
+                        Glufosinate and dicamba + glyphosate
+                        applied early or late postemergence
+                        reduced Palmer amaranth density relative
+                        to glyphosate applied postemergence.
+
+                    </p>
+
+
+                    <!-- DOI and manuscript buttons -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/Akuoko-et-al-2026-Truvera1.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Manuscript &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2026 CONFERENCE POSTER                    -->
+            <!-- SEEING WEEDS, SPRAYING WITH PRECISION     -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="presentation-2026-1">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge poster">
+                            Conference poster
+                        </b>
+
+                        <span>2026</span>
+
+                    </p>
+
+
+                    <!-- Presentation title -->
+
+                    <h2>
+
+                        <a href="#presentation-2026-1">
+
+                            Seeing Weeds, Spraying with Precision:
+                            Targeted Weed Control in Tree Fruits
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>
+                        and Joshua Miranda
+
+                    </p>
+
+
+                    <!-- Conference name -->
+
+                    <p class="venue">
+
+                        <i>
+                            81st Annual Meetings of the North
+                            Central Weed Science and Northeastern
+                            Weed Science Societies
+                            &middot; Columbus, OH
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        This project examines how targeting
+                        individual weeds can reduce the area
+                        sprayed in tree fruit plantings,
+                        subsequently increasing herbicide
+                        spray volume savings. Weed control
+                        with spot spraying was comparable to
+                        conventional broadcast spraying, but
+                        with less herbicide applied.
+
+                    </p>
+
+
+                    <!-- Poster and conference proceedings -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/Seeing-Weeds-Seeing-with-Precision.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Poster &nearr;
+
+                        </a>
+
+                        <a class="resource"
+                            href="Documents/publications/NCWSS-NEWSS-2026-Program-FINAL.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Conference Proceedings &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2026 CONFERENCE TALK                      -->
+            <!-- TWO TECHNOLOGIES, ONE TARGET              -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="presentation-2026-2">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge talk">
+                            Conference talk
+                        </b>
+
+                        <span>2026</span>
+
+                    </p>
+
+
+                    <!-- Presentation title -->
+
+                    <h2>
+
+                        <a href="#presentation-2026-2">
+
+                            Two Technologies, One Target:
+                            Electrical Weeding and Spot-Spraying
+                            in Orchards
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>
+                        and Joshua Miranda
+
+                    </p>
+
+
+                    <!-- Conference name -->
+
+                    <p class="venue">
+
+                        <i>
+                            81st Annual Meetings of the North
+                            Central Weed Science and Northeastern
+                            Weed Science Societies
+                            &middot; Columbus, OH
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        We compared orchard weed management
+                        programs that use electrical weeding
+                        and spot spraying at different times
+                        in the growing season with broadcast
+                        spraying. Integrating electrical weed
+                        control and spot spray technology
+                        provided dandelion and grass control
+                        comparable to broadcast spraying, but
+                        with less herbicide applied. Electrical
+                        weed control applied alone, at either
+                        energy level
+                        (6.5 or 13.0 kJ m<sup>&minus;2</sup>),
+                        provided dandelion control comparable
+                        to broadcast herbicide application
+                        alone but resulted in significantly
+                        lower grass control.
+
+                    </p>
+
+
+                    <!-- Slides and conference proceedings -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/Two-Technologies-One-Target.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Slides &nearr;
+
+                        </a>
+
+                        <a class="resource"
+                            href="Documents/publications/NCWSS-NEWSS-2026-Program-FINAL.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Conference Proceedings &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2026 CONFERENCE POSTER                    -->
+            <!-- MSU GRADUATE ACADEMIC CONFERENCE          -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="presentation-2026-3">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge poster">
+                            Conference poster
+                        </b>
+
+                        <span>2026</span>
+
+                    </p>
+
+
+                    <!-- Presentation title -->
+
+                    <h2>
+
+                        <a href="#presentation-2026-3">
+
+                            Metamitron for Palmer amaranth
+                            (<i>Amaranthus palmeri</i>)
+                            management in sugar beet:
+                            From years of field trials to
+                            registration
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Kniss AR,
+                        Felix J,
+                        Westra P,
+                        Alder C,
+                        Lawrence NC
+
+                    </p>
+
+
+                    <!-- Conference name -->
+
+                    <p class="venue">
+
+                        <i>
+                            18th Annual Graduate Academic
+                            Conference, Michigan State University
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        This presentation traces the progression
+                        of metamitron research from years of
+                        field trials in sugar beet to emergency
+                        use authorization for Palmer amaranth
+                        management in Nebraska and Colorado
+                        in 2024, followed by its expansion
+                        to Wyoming, Idaho, and Oregon in 2025.
+
+                    </p>
+
+
+                    <!-- Poster -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/Metamitron-COGS.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Poster &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2025 CONFERENCE TALK                      -->
+            <!-- AMERICAN SOCIETY OF SUGAR BEET            -->
+            <!-- TECHNOLOGISTS                             -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="presentation-2025-4">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge talk">
+                            Conference talk
+                        </b>
+
+                        <span>2025</span>
+
+                    </p>
+
+
+                    <!-- Presentation title -->
+
+                    <h2>
+
+                        <a href="#presentation-2025-4">
+
+                            Evaluating metamitron safety and
+                            weed control based on 2024
+                            emergency use label
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Kniss AR,
+                        Lawrence NC
+
+                    </p>
+
+
+                    <!-- Conference name -->
+
+                    <p class="venue">
+
+                        <i>
+                            43rd American Society of Sugar Beet
+                            Technologists Biennial Meeting
+                            &middot; Long Beach, CA
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        We evaluated how sugar beet and weeds
+                        responded to metamitron under the
+                        conditions of the 2024 emergency
+                        use label.
+
+                    </p>
+
+
+                    <!-- Slides and conference proceedings -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/Metamitron-ASSBT.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Slides &nearr;
+
+                        </a>
+
+                        <a class="resource"
+                            href="Documents/publications/ASSBT-Proceedings.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Conference Proceedings &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2025 CONFERENCE TALK                      -->
+            <!-- WESTERN SOCIETY OF WEED SCIENCE           -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="presentation-2025-5">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge talk">
+                            Conference talk
+                        </b>
+
+                        <span>2025</span>
+
+                    </p>
+
+
+                    <!-- Presentation title -->
+
+                    <h2>
+
+                        <a href="#presentation-2025-5">
+
+                            Evaluating corn herbicides that
+                            will allow dry bean and sugar
+                            beet rotation
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>
+                        and Lawrence NC
+
+                    </p>
+
+
+                    <!-- Conference name -->
+
+                    <p class="venue">
+
+                        <i>
+                            Western Society of Weed Science
+                            Annual Meeting
+                            &middot; Seattle, WA
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        Effective herbicide options in sugarbeet
+                        and dry edible bean are limited.
+                        Corn production often precedes these
+                        crops in rotation, and provides a
+                        crucial window for controlling
+                        herbicide-resistant weeds before
+                        sugarbeet or dry bean rotation.
+                        This talk examined the efficacy
+                        and economics of different corn
+                        herbicide programs.
+
+                    </p>
+
+
+                    <!-- Slides and conference proceedings -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/WSWS-25-Corn-Herbicide.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Slides &nearr;
+
+                        </a>
+
+                        <a class="resource"
+                            href="Documents/publications/WSWS-25-Proceedings.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Conference Proceedings &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2025 CONFERENCE POSTER                    -->
+            <!-- WESTERN SOCIETY OF WEED SCIENCE           -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="presentation-2025-6">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge poster">
+                            Conference poster
+                        </b>
+
+                        <span>2025</span>
+
+                    </p>
+
+
+                    <!-- Presentation title -->
+
+                    <h2>
+
+                        <a href="#presentation-2025-6">
+
+                            Establishing the maximum control
+                            height of common lambsquarters in
+                            dicamba, glyphosate, and
+                            glufosinate-resistant sugar beet
+                            in the Western United States
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Adjesiwor AT,
+                        Felix J,
+                        Kniss AR,
+                        Lawrence NC
+
+                    </p>
+
+
+                    <!-- Conference name -->
+
+                    <p class="venue">
+
+                        <i>
+                            Western Society of Weed Science
+                            Annual Meeting
+                            &middot; Seattle, WA
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        We studied how the height of common
+                        lambsquarters at herbicide application
+                        affects dicamba, glufosinate,
+                        glyphosate, and glyphosate +
+                        glufosinate performance in sugar beet.
+
+                    </p>
+
+
+                    <!-- Poster and conference proceedings -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/WSWS-25-Poster.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Poster &nearr;
+
+                        </a>
+
+                        <a class="resource"
+                            href="Documents/publications/WSWS-25-Proceedings.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Conference Proceedings &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2024 CONFERENCE POSTER                    -->
+            <!-- WESTERN SOCIETY OF WEED SCIENCE           -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="presentation-2024-7">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge poster">
+                            Conference poster
+                        </b>
+
+                        <span>2024</span>
+
+                    </p>
+
+
+                    <!-- Presentation title -->
+
+                    <h2>
+
+                        <a href="#presentation-2024-7">
+
+                            Evaluation of dicamba, glyphosate,
+                            and glufosinate-resistant sugar
+                            beet across the western production
+                            region
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Adjesiwor AT,
+                        Felix J,
+                        Kniss AR,
+                        Lawrence NC
+
+                    </p>
+
+
+                    <!-- Conference name -->
+
+                    <p class="venue">
+
+                        <i>
+                            Western Society of Weed Science
+                            Annual Meeting
+                            &middot; Denver, CO
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        Trials across the western production
+                        region compared weed management
+                        options in sugar beet resistant
+                        to dicamba, glufosinate, and
+                        glyphosate.
+
+                    </p>
+
+
+                    <!-- Poster and conference proceedings -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/WSWS-24-Poster.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Poster &nearr;
+
+                        </a>
+
+                        <a class="resource"
+                            href="Documents/publications/WSWS-24-Proceedings.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Conference Proceedings &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- 2024 CONFERENCE TALK                      -->
+            <!-- WESTERN SOCIETY OF WEED SCIENCE           -->
+            <!-- ========================================= -->
+
+            <li data-type="conference" id="presentation-2024-8">
+
+                <article>
+
+                    <p class="meta">
+
+                        <b class="badge talk">
+                            Conference talk
+                        </b>
+
+                        <span>2024</span>
+
+                    </p>
+
+
+                    <!-- Presentation title -->
+
+                    <h2>
+
+                        <a href="#presentation-2024-8">
+
+                            Optimization of metamitron rate
+                            applied PRE in sugar beet for
+                            management of Palmer amaranth
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Westra P,
+                        Proctor C,
+                        Creech CF,
+                        Lawrence NC
+
+                    </p>
+
+
+                    <!-- Conference name -->
+
+                    <p class="venue">
+
+                        <i>
+                            Western Society of Weed Science
+                            Annual Meeting
+                            &middot; Denver, CO
+                        </i>
+
+                    </p>
+
+
+                    <!-- Mini-abstract -->
+
+                    <p class="summary">
+
+                        We identified an optimal rate of
+                        metamitron (with or without
+                        ethofumesate) needed for effective
+                        Palmer amaranth control in sugar beet.
+
+                    </p>
+
+
+                    <!-- Slides and conference proceedings -->
+
+                    <div class="resources">
+
+                        <a class="resource"
+                            href="Documents/publications/WSWS-24-Oral.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Slides &nearr;
+
+                        </a>
+
+                        <a class="resource"
+                            href="Documents/publications/WSWS-24-Proceedings.pdf"
+                            target="_blank"
+                            rel="noopener">
+
+                            Conference Proceedings &nearr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </li>
+
+                       <!-- ========================================= -->
+            <!-- RESEARCH REPORTS                          -->
+            <!-- NEBGUIDE — UNDER REVIEW                   -->
+            <!-- ========================================= -->
+
+            <li data-type="report" id="report-2026-1">
+
+                <article>
+
+
+                    <!-- Publication status and year -->
+
+                    <p class="meta">
+
+                        <b class="badge review">
+                            Under review
+                        </b>
+
+                        <span>2027</span>
+
+                    </p>
+
+
+                    <!-- Research report title -->
+
+                    <h2>
+
+                        <a href="#report-2026-1">
+
+                            Economic Analysis of Diversified
+                            Corn Herbicide Programs for Weed
+                            Management and Rotation Flexibility
+                            in Western Nebraska
+
+                        </a>
+
+                    </h2>
+
+
+                    <!-- Authors -->
+
+                    <p>
+
+                        <strong>Abraham Akuoko</strong>,
+                        Joshua Miranda, and
+                        Nevin C. Lawrence
+
+                    </p>
+
+
+                    <!-- Publication outlet -->
+
+                    <p class="venue">
+
+                        <i>NebGuide</i>
+
+                    </p>
+
+
+                    <!-- ================================= -->
+                    <!-- MINI-ABSTRACT                     -->
+                    <!-- ================================= -->
+
+
+                    <!-- Key finding 1 -->
+
+                    <p class="summary">
+
+                        &bull; Managing herbicide-resistant
+                        weeds in corn prior to rotating to
+                        dry edible bean or sugar beet is one
+                        of the most critical periods for
+                        managing difficult-to-control weeds
+                        in western Nebraska. We found that
+                        the cheapest herbicide program is
+                        not always the most profitable or
+                        sustainable program. Herbicide
+                        program decisions should consider
+                        weed control, crop yield, herbicide
+                        cost, future resistance risk,
+                        seedbank management, and rotational
+                        crop safety.
+
+                    </p>
+
+
+                    <!-- Key finding 2 -->
+
+                    <p class="summary">
+
+                        &bull; Two-pass herbicide programs
+                        consisting of preemergence followed
+                        by postemergence applications can
+                        improve season-long weed control
+                        and reduce the risk of selecting
+                        for new resistant biotypes.
+                        However, two-pass programs do not
+                        always increase profitability, so
+                        program cost and expected weed
+                        control should both be considered.
+                        We demonstrated how growers could
+                        utilize the
+
+                        <a href="https://wyoweeds.shinyapps.io/HerbicideRiskCalculator/"
+                           target="_blank"
+                           rel="noopener">
+
+                            Herbicide Resistance Risk
+                            Calculator (HRRC)</a>
+
+                        to plan a rotational weed
+                        management program.
+
+                    </p>
+
+
+                    <!-- Add NebGuide PDF upon publication -->
+
+
+                </article>
+
+            </li>
+
+
+            <!-- ========================================= -->
+            <!-- END OF PUBLICATIONS ARCHIVE               -->
+            <!-- ========================================= -->
+
+
+        </ol>
+    </main>
+
+
+    <!-- ================================================= -->
+    <!-- FOOTER                                            -->
+    <!-- ================================================= -->
+
+    <footer>
+
+        <p>
+            <a href="#top">Back to Top &uarr;</a>
+        </p>
+
+        <p>
+            &copy; 2027 Abraham Akuoko.
+            All rights reserved. East Lansing, Michigan, USA.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

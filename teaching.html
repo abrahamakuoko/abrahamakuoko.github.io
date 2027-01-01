@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <!-- ============================================= -->
+    <!-- WEBSITE METADATA                              -->
+    <!-- ============================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Teaching and Extension activities of
+          Abraham Akuoko in soil science, weed science
+          and agricultural technology.">
+
+    <meta name="author" content="Abraham Akuoko">
+
+
+    <!-- Browser tab title -->
+
+    <title>Teaching and Extension | Abraham Akuoko</title>
+
+
+    <!-- Shared stylesheet -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- Shared JavaScript -->
+
+    <script src="js/script.js" defer></script>
+
+
+    <!-- ============================================= -->
+    <!-- TEACHING AND EXTENSION PAGE STYLING           -->
+    <!-- ============================================= -->
+
+    <style>
+
+
+        /* ========================================= */
+        /* 1. TEACHING AND EXTENSION TABS            */
+        /* ========================================= */
+
+        .te-tabs {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            margin-top: 26px;
+
+            margin-bottom: 32px;
+
+        }
+
+
+        .te-tabs[hidden],
+        .te-panel[hidden] {
+
+            display: none;
+
+        }
+
+
+        /* Individual tab buttons */
+
+        .te-tabs button {
+
+            font-family: inherit;
+
+            font-size: 15px;
+
+            font-weight: 600;
+
+            color: var(--ink);
+
+            background: var(--card);
+
+            border: 1px solid var(--line);
+
+            border-radius: 24px;
+
+            padding: 10px 22px;
+
+            cursor: pointer;
+
+            transition:
+                background-color 0.25s ease,
+                color 0.25s ease,
+                border-color 0.25s ease;
+
+        }
+
+
+        /* Tab hover effect */
+
+        .te-tabs button:hover {
+
+            background: var(--hover);
+
+        }
+
+
+        /* Currently selected tab */
+
+        .te-tabs button[aria-selected="true"] {
+
+            background: var(--ink);
+
+            color: var(--bg);
+
+            border-color: var(--ink);
+
+        }
+
+
+        /* Keyboard accessibility */
+
+        .te-tabs button:focus-visible,
+        .te-panel:focus-visible {
+
+            outline: 2px solid var(--link);
+
+            outline-offset: 4px;
+
+        }
+
+
+        /* ========================================= */
+        /* 2. TEACHING AND EXTENSION PANELS          */
+        /* ========================================= */
+
+        .te-panel {
+
+            margin-bottom: 42px;
+
+        }
+
+
+        .te-panel h2 {
+
+            font-size: 25px;
+
+            font-weight: 700;
+
+            color: var(--ink);
+
+            margin: 0 0 20px;
+
+            letter-spacing: -0.5px;
+
+        }
+
+
+        .te-panel h3 {
+
+            color: var(--ink);
+
+            margin: 0;
+
+            font-size: 19px;
+
+            font-weight: 700;
+
+            line-height: 1.4;
+
+        }
+
+
+        .te-panel p {
+
+            margin: 7px 0 0;
+
+            line-height: 1.75;
+
+            font-size: 16px;
+
+            color: var(--text);
+
+            max-width: 75ch;
+
+        }
+
+
+        /* ========================================= */
+        /* 3. INDIVIDUAL EXPERIENCE ENTRIES          */
+        /* ========================================= */
+
+        .te-entry {
+
+            display: grid;
+
+            grid-template-columns: 150px minmax(0, 1fr);
+
+            align-items: start;
+
+            gap: 20px;
+
+            border-top: 1px solid var(--line);
+
+            padding: 26px 0;
+
+        }
+
+
+        /* Academic year or semester */
+
+        .te-date {
+
+            color: var(--link);
+
+            font-weight: 650;
+
+            font-size: 15px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* ========================================= */
+        /* 4. TEACHING COURSE CARDS                  */
+        /* ========================================= */
+
+        .te-courses {
+
+            display: grid;
+
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+
+            gap: 16px;
+
+            list-style: none;
+
+            margin: 20px 0 0;
+
+            padding: 0;
+
+        }
+
+
+        /* Individual course cards */
+
+        .te-courses li {
+
+            padding: 20px;
+
+            background: var(--card);
+
+            border: 1px solid var(--line);
+
+            border-radius: 14px;
+
+            color: var(--ink);
+
+            font-size: 16px;
+
+            font-weight: 500;
+
+            line-height: 1.6;
+
+        }
+
+
+        /* Course codes */
+
+        .te-courses strong {
+
+            display: block;
+
+            color: var(--link);
+
+            font-size: 14px;
+
+            font-weight: 700;
+
+            margin-bottom: 6px;
+
+        }
+
+
+        /* ========================================= */
+        /* 5. LABORATORY INSTRUCTION                 */
+        /* ========================================= */
+
+        .te-panel .te-lab {
+
+            margin-top: 18px;
+
+        }
+
+
+        /* ========================================= */
+        /* 6. UPCOMING EXTENSION BADGE               */
+        /* ========================================= */
+
+        .te-upcoming {
+
+            display: inline-block;
+
+            padding: 2px 10px;
+
+            margin-left: 4px;
+
+            border: 1px solid var(--line);
+
+            border-radius: 999px;
+
+            background: var(--hover);
+
+            color: var(--link);
+
+            font-size: 13px;
+
+            font-weight: 600;
+
+        }
+
+
+        /* ========================================= */
+        /* 7. EXTENSION HANDOUT BUTTON               */
+        /* ========================================= */
+
+        .te-panel .te-handout {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            margin-top: 16px;
+
+            padding: 9px 17px;
+
+            border: 1px solid var(--line);
+
+            border-radius: 9px;
+
+            background: var(--card);
+
+            color: var(--ink);
+
+            font-size: 15px;
+
+            font-weight: 600;
+
+            text-decoration: none;
+
+        }
+
+
+        /* Handout button hover effect */
+
+        .te-panel .te-handout:hover {
+
+            background: var(--hover);
+
+            border-color: var(--text);
+
+        }
+
+
+        /* Keyboard accessibility */
+
+        .te-panel .te-handout:focus-visible {
+
+            outline: 2px solid var(--link);
+
+            outline-offset: 4px;
+
+        }
+
+
+        /* ========================================= */
+        /* 8. MOBILE RESPONSIVENESS                  */
+        /* ========================================= */
+
+        @media (max-width: 680px) {
+
+
+            .te-entry {
+
+                grid-template-columns: 1fr;
+
+                gap: 8px;
+
+                padding: 22px 0;
+
+            }
+
+
+            .te-courses {
+
+                grid-template-columns: 1fr;
+
+                gap: 12px;
+
+            }
+
+
+            .te-tabs button {
+
+                flex: 1;
+
+                padding: 10px;
+
+            }
+
+
+            .te-panel h2 {
+
+                font-size: 23px;
+
+            }
+
+
+            .te-panel h3 {
+
+                font-size: 18px;
+
+            }
+
+
+            .te-panel p {
+
+                font-size: 15px;
+
+            }
+
+
+            .te-date {
+
+                font-size: 14px;
+
+            }
+
+        }
+
+
+    </style>
+
+
+</head>
+
+
+<body id="top" class="teaching-page">
+
+
+    <!-- ============================================= -->
+    <!-- NAVIGATION MENU                               -->
+    <!-- ============================================= -->
+
+    <header class="site-header">
+
+        <nav aria-label="Main navigation">
+
+
+            <!-- Home -->
+
+            <a href="index.html">
+                Home
+            </a>
+
+
+            <!-- Curriculum Vitae -->
+
+            <a href="cv.html">
+                CV
+            </a>
+
+
+            <!-- Publications and Presentations -->
+
+            <a href="publications.html">
+                Publications/ Presentations
+            </a>
+
+
+            <!-- Teaching and Extension -->
+
+            <a href="teaching.html" aria-current="page">
+                Teaching/ Extension
+            </a>
+
+
+            <!-- Blog Posts and Bulletins -->
+
+            <a href="blog.html">
+                Blog Posts/ Bulletins
+            </a>
+
+
+            <!-- Gallery -->
+
+            <a href="gallery.html">
+                Gallery
+            </a>
+
+
+            <!-- ===================================== -->
+            <!-- LIGHT AND DARK MODE TOGGLE            -->
+            <!-- ===================================== -->
+
+            <button
+                type="button"
+                id="theme"
+                aria-label="Toggle color theme"
+                title="Toggle light and dark mode"
+                hidden>
+
+
+                <!-- Sun icon -->
+
+                <svg class="sun"
+                     xmlns="http://www.w3.org/2000/svg"
+                     width="20"
+                     height="20"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <circle cx="12" cy="12" r="4"></circle>
+
+                    <path d="M12 2v2
+                             M12 20v2
+                             M4.93 4.93l1.42 1.42
+                             M17.65 17.65l1.42 1.42
+                             M2 12h2
+                             M20 12h2
+                             M4.93 19.07l1.42-1.42
+                             M17.65 6.35l1.42-1.42">
+                    </path>
+
+                </svg>
+
+
+                <!-- Moon icon -->
+
+                <svg class="moon"
+                     xmlns="http://www.w3.org/2000/svg"
+                     width="20"
+                     height="20"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M21 12.79
+                             A9 9 0 1 1 11.21 3
+                             7 7 0 0 0 21 12.79Z">
+                    </path>
+
+                </svg>
+
+
+            </button>
+
+
+        </nav>
+
+    </header>
+
+
+    <!-- ============================================= -->
+    <!-- MAIN CONTENT                                  -->
+    <!-- ============================================= -->
+
+        <main>
+
+
+        <!-- ========================================= -->
+        <!-- PAGE HEADING                              -->
+        <!-- ========================================= -->
+
+        <h1>Teaching and Extension</h1>
+
+
+        <!-- ========================================= -->
+        <!-- EXTENSION PHILOSOPHY                     -->
+        <!-- ========================================= -->
+
+        <div class="extension-philosophy">
+
+            <h2>My Research & Extension Philosophy</h2>
+
+            <blockquote>
+
+                <p>
+
+                    I aim to test and evaluate management
+                    strategies so growers do not have to
+                    bear the risks and costs of experimenting
+                    on their own.
+                    My research program seeks to address the challanges of
+                    herbicide-resistant weeds and the need for sustainable weed management strategies
+                    by integrating non-chemical control, precision application technologies,
+                    and electrical weed control methods; and examining how and when these emerging 
+                    technologies such as sensor-guided sprayers, electrical weed control, lasers, and
+                    autonomous systems can be strategically integrated with conventional weed management while reducing
+                    potential effects on beneficial insects and soil microorganisms.
+
+                </p>
+
+            </blockquote>
+
+        </div>
+
+
+        <!-- ========================================= -->
+        <!-- INTERACTIVE NAVIGATION TABS               -->
+        <!-- ========================================= -->
+
+        <div class="te-tabs"
+             role="tablist"
+             aria-label="Teaching and Extension"
+             hidden>
+
+
+            <!-- Teaching tab -->
+
+            <button
+                type="button"
+                role="tab"
+                id="tab-teaching"
+                aria-controls="teaching">
+
+                Teaching
+
+            </button>
+
+
+            <!-- Extension tab -->
+
+            <button
+                type="button"
+                role="tab"
+                id="tab-extension"
+                aria-controls="extension">
+
+                Extension
+
+            </button>
+
+
+        </div>
+
+
+        <!-- ========================================= -->
+        <!-- TEACHING SECTION                          -->
+        <!-- ========================================= -->
+
+        <section class="te-panel" id="teaching">
+
+
+            <h2>Teaching Experience</h2>
+
+
+            <!-- ===================================== -->
+            <!-- TEACHING ASSISTANTSHIP — KNUST        -->
+            <!-- ===================================== -->
+
+            <article class="te-entry">
+
+
+                <!-- Academic year -->
+
+                <div class="te-date">
+
+                    2022 &ndash; 2023
+
+                </div>
+
+
+                <!-- Teaching information -->
+
+                <div>
+
+                    <h3>
+
+                        Teaching Assistant
+
+                    </h3>
+
+
+                    <!-- Institution -->
+
+                    <p>
+
+                        Kwame Nkrumah University of Science
+                        and Technology &middot; Kumasi, Ghana
+
+                    </p>
+
+
+                    <!-- Courses taught -->
+
+                    <ul class="te-courses">
+
+
+                        <!-- Course 1 -->
+
+                        <li>
+
+                            <strong>CS 152</strong>
+
+                            Soil Microbiology
+
+                        </li>
+
+
+                        <!-- Course 2 -->
+
+                        <li>
+
+                            <strong>CS 451</strong>
+
+                            Integration and Application
+                            of Soil Science
+
+                        </li>
+
+
+                    </ul>
+
+
+                    <!-- Laboratory teaching experience -->
+
+                    <p class="te-lab">
+
+                        I helped teach students how to perform
+                        serial dilutions and grow microbial
+                        cultures on agar plates.
+
+                    </p>
+
+
+                </div>
+
+
+            </article>
+
+
+            <!-- Add future teaching experiences here -->
+
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- EXTENSION SECTION                         -->
+        <!-- ========================================= -->
+
+        <section class="te-panel" id="extension">
+
+
+            <h2>Extension Talks and Field Days</h2>
+
+
+            <!-- ===================================== -->
+            <!-- 2027 — NORTHWEST ORCHARD AND          -->
+            <!-- VINEYARD SHOW                         -->
+            <!-- ===================================== -->
+
+            <article class="te-entry">
+
+
+                <!-- Date and upcoming badge -->
+
+                <div class="te-date">
+
+                    Winter 2027
+
+                    <span class="te-upcoming">
+                        Upcoming
+                    </span>
+
+                </div>
+
+
+                <!-- Event information -->
+
+                <div>
+
+                    <h3>
+
+                        Northwest Orchard and Vineyard Show
+
+                    </h3>
+
+
+                    <!-- Description -->
+
+                    <p>
+
+                        I will discuss alternatives to
+                        glyphosate and emerging weed control
+                        technologies, including electrical
+                        weed control, precision spot spraying,
+                        and laser weeders.
+
+                    </p>
+
+
+                    <!-- Add presentation slides after event -->
+
+
+                </div>
+
+
+            </article>
+
+
+            <!-- ===================================== -->
+            <!-- SUMMER 2026 — MSU FIELD DAY           -->
+            <!-- ===================================== -->
+
+            <article class="te-entry">
+
+
+                <!-- Date -->
+
+                <div class="te-date">
+
+                    Summer 2026
+
+                </div>
+
+
+                <!-- Event information -->
+
+                <div>
+
+                    <h3>
+
+                        Farming for the Future Field Day
+
+                    </h3>
+
+
+                    <!-- Institution -->
+
+                    <p>
+
+                        <i>
+
+                            Hart, Michigan State University
+
+                        </i>
+
+                    </p>
+
+
+                    <!-- Description -->
+
+                    <p>
+
+                        I discussed advances in electrical
+                        weed control technology in apple orchards
+                        and demonstrated a Burro&trade; robot.
+
+                    </p>
+
+
+                    <!-- Extension handout -->
+
+                    <a class="te-handout"
+                       href="Documents/extension/Farming-for-Future.pdf"
+                       target="_blank"
+                       rel="noopener"
+                       aria-label="Handout for Farming for the Future Field Day (PDF, opens in a new tab)">
+
+                        Handout
+
+                    </a>
+
+
+                </div>
+
+
+            </article>
+
+
+            <!-- ===================================== -->
+            <!-- SUMMER 2025 — WEED SCIENCE TOUR       -->
+            <!-- ===================================== -->
+
+            <article class="te-entry">
+
+
+                <!-- Date -->
+
+                <div class="te-date">
+
+                    Summer 2025
+
+                </div>
+
+
+                <!-- Event information -->
+
+                <div>
+
+                    <h3>
+
+                        Weed Science Tour
+
+                    </h3>
+
+
+                    <!-- Institution -->
+
+                    <p>
+
+                        <i>
+
+                            Panhandle Research, Extension
+                            and Education Center &middot;
+                            University of Nebraska&ndash;Lincoln
+
+                        </i>
+
+                    </p>
+
+
+                    <!-- Description -->
+
+                    <p>
+
+                        Can growers replant a damaged sugar
+                        beet field with dry edible beans
+                        after applying metamitron? I presented
+                        a case study evaluating metamitron
+                        safety in dry edible beans as a
+                        potential replacement crop following
+                        sugar beet damage.
+
+                    </p>
+
+
+                    <!-- Add photographs or slides here -->
+
+
+                </div>
+
+
+            </article>
+
+
+            <!-- ===================================== -->
+            <!-- SUMMER 2025 — PARTT                   -->
+            <!-- ===================================== -->
+
+            <article class="te-entry">
+
+
+                <!-- Date -->
+
+                <div class="te-date">
+
+                    Summer 2025
+
+                </div>
+
+
+                <!-- Event information -->
+
+                <div>
+
+                    <h3>
+
+                        Panhandle Ag and Research
+                        Technology Tour (PARTT)
+
+                    </h3>
+
+
+                    <!-- Institution -->
+
+                    <p>
+
+                        <i>
+
+                            Panhandle Research, Extension
+                            and Education Center &middot;
+                            University of Nebraska&ndash;Lincoln
+
+                        </i>
+
+                    </p>
+
+
+                    <!-- Description -->
+
+                    <p>
+
+                        I compared the efficacy of lactofen
+                        and acifluorfen for Palmer amaranth
+                        (<i>Amaranthus palmeri</i>) control
+                        and discussed the potential risks
+                        of crop injury associated with application 
+                        timing in dry edible beans.
+
+                    </p>
+
+
+                    <!-- Add photographs or slides here -->
+
+
+                </div>
+
+
+            </article>
+
+
+            <!-- ===================================== -->
+            <!-- SUMMER 2024 — WEED SCIENCE TOUR       -->
+            <!-- ===================================== -->
+
+            <article class="te-entry">
+
+
+                <!-- Date -->
+
+                <div class="te-date">
+
+                    Summer 2024
+
+                </div>
+
+
+                <!-- Event information -->
+
+                <div>
+
+                    <h3>
+
+                        Weed Science Tour
+
+                    </h3>
+
+
+                    <!-- Institution -->
+
+                    <p>
+
+                        <i>
+
+                            Panhandle Research, Extension
+                            and Education Center &middot;
+                            University of Nebraska&ndash;Lincoln
+
+                        </i>
+
+                    </p>
+
+
+                    <!-- Description -->
+
+                    <p>
+
+                        I presented research findings on
+                        metamitron efficacy and crop safety
+                        in sugar beet under the 2024
+                        Section 18 emergency use label.
+
+                    </p>
+
+
+                    <!-- Add photographs or slides here -->
+
+
+                </div>
+
+
+            </article>
+
+
+            <!-- Add future Extension activities here -->
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ============================================= -->
+    <!-- WEBSITE FOOTER                                -->
+    <!-- ============================================= -->
+
+    <footer>
+
+
+        <!-- Back to top -->
+
+        <p>
+
+            <a href="#top">
+
+                Back to Top &uarr;
+
+            </a>
+
+        </p>
+
+
+        <!-- Copyright -->
+
+        <p>
+
+            &copy; 2027 Abraham Akuoko.
+            All rights reserved. East Lansing, Michigan, USA.
+
+        </p>
+
+
+    </footer>
+
+
+    <!-- ============================================= -->
+    <!-- TEACHING AND EXTENSION TAB JAVASCRIPT         -->
+    <!-- ============================================= -->
+
+    <script>
+
+        (() => {
+
+
+            /* ===================================== */
+            /* 1. SELECT TAB ELEMENTS                */
+            /* ===================================== */
+
+            const bar = document.querySelector(".te-tabs");
+
+            const tabs = [
+                ...bar.querySelectorAll("button")
+            ];
+
+
+            /* Identify corresponding content panels */
+
+            const panels = tabs.map((tab) =>
+
+                document.getElementById(
+                    tab.getAttribute("aria-controls")
+                )
+
+            );
+
+
+            /* ===================================== */
+            /* 2. DISPLAY SELECTED TAB               */
+            /* ===================================== */
+
+            function select(index) {
+
+                tabs.forEach((tab, i) => {
+
+
+                    /* Highlight selected tab */
+
+                    tab.setAttribute(
+                        "aria-selected",
+                        String(i === index)
+                    );
+
+
+                    /* Keyboard navigation */
+
+                    tab.tabIndex = i === index ? 0 : -1;
+
+
+                    /* Display selected content */
+
+                    panels[i].hidden = i !== index;
+
+                });
+
+            }
+
+
+            /* ===================================== */
+            /* 3. TAB CLICK FUNCTIONALITY            */
+            /* ===================================== */
+
+            tabs.forEach((tab, i) => {
+
+
+                /* Accessibility settings */
+
+                panels[i].setAttribute(
+                    "role",
+                    "tabpanel"
+                );
+
+
+                panels[i].setAttribute(
+                    "aria-labelledby",
+                    tab.id
+                );
+
+
+                panels[i].tabIndex = 0;
+
+
+                /* Switch tabs when clicked */
+
+                tab.addEventListener("click", () => {
+
+                    select(i);
+
+                });
+
+
+                /* ================================= */
+                /* 4. KEYBOARD NAVIGATION            */
+                /* ================================= */
+
+                tab.addEventListener("keydown", (event) => {
+
+                    const keys = {
+
+                        ArrowRight: (i + 1) % tabs.length,
+
+                        ArrowLeft:
+                            (i + tabs.length - 1) % tabs.length,
+
+                        Home: 0,
+
+                        End: tabs.length - 1
+
+                    };
+
+
+                    if (!Object.hasOwn(keys, event.key)) {
+
+                        return;
+
+                    }
+
+
+                    event.preventDefault();
+
+                    select(keys[event.key]);
+
+                    tabs[keys[event.key]].focus();
+
+                });
+
+            });
+
+
+            /* ===================================== */
+            /* 5. INITIALIZE DEFAULT TAB             */
+            /* ===================================== */
+
+            select(
+                window.location.hash === "#extension" ? 1 : 0
+            );
+
+
+            /* Display navigation tabs */
+
+            bar.hidden = false;
+
+
+        })();
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <!-- ============================================= -->
+    <!-- WEBSITE METADATA                              -->
+    <!-- ============================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Abraham Akuoko">
+
+    <meta name="description"
+          content="Explore images and visuals from
+          Abraham Akuoko's field experience and road trips.">
+
+
+    <!-- Browser tab title -->
+
+    <title>Gallery | Abraham Akuoko</title>
+
+
+    <!-- Shared stylesheet -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- Shared JavaScript -->
+
+    <script src="js/script.js" defer></script>
+
+
+</head>
+
+
+<body id="top" class="gallery-page">
+
+
+    <!-- ============================================= -->
+    <!-- NAVIGATION MENU                               -->
+    <!-- ============================================= -->
+
+    <header class="site-header">
+
+        <nav aria-label="Main navigation">
+
+
+            <!-- Home -->
+
+            <a href="index.html">
+                Home
+            </a>
+
+
+            <!-- Curriculum Vitae -->
+
+            <a href="cv.html">
+                CV
+            </a>
+
+
+            <!-- Publications and Presentations -->
+
+            <a href="publications.html">
+                Publications/ Presentations
+            </a>
+
+
+            <!-- Teaching and Extension -->
+
+            <a href="teaching.html">
+                Teaching/ Extension
+            </a>
+
+
+            <!-- Blog Posts and Bulletins -->
+
+            <a href="blog.html">
+                Blog Posts/ Bulletins
+            </a>
+
+
+            <!-- Gallery -->
+
+            <a href="gallery.html" aria-current="page">
+                Gallery
+            </a>
+
+
+            <!-- ===================================== -->
+            <!-- LIGHT AND DARK MODE TOGGLE            -->
+            <!-- ===================================== -->
+
+            <button
+                type="button"
+                id="theme"
+                aria-label="Toggle color theme"
+                title="Toggle light and dark mode"
+                hidden>
+
+
+                <!-- Sun icon -->
+
+                <svg class="sun"
+                     xmlns="http://www.w3.org/2000/svg"
+                     width="20"
+                     height="20"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <circle cx="12" cy="12" r="4"></circle>
+
+                    <path d="M12 2v2
+                             M12 20v2
+                             M4.93 4.93l1.42 1.42
+                             M17.65 17.65l1.42 1.42
+                             M2 12h2
+                             M20 12h2
+                             M4.93 19.07l1.42-1.42
+                             M17.65 6.35l1.42-1.42">
+                    </path>
+
+                </svg>
+
+
+                <!-- Moon icon -->
+
+                <svg class="moon"
+                     xmlns="http://www.w3.org/2000/svg"
+                     width="20"
+                     height="20"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M21 12.79
+                             A9 9 0 1 1 11.21 3
+                             7 7 0 0 0 21 12.79Z">
+                    </path>
+
+                </svg>
+
+
+            </button>
+
+
+        </nav>
+
+    </header>
+
+
+    <!-- ============================================= -->
+    <!-- MAIN CONTENT                                  -->
+    <!-- ============================================= -->
+
+    <main class="gallery-main">
+
+
+        <!-- ========================================= -->
+        <!-- GALLERY HEADING                           -->
+        <!-- ========================================= -->
+
+        <h1>Gallery</h1>
+
+
+        <!-- Gallery introduction -->
+
+        <p class="gallery-intro">
+
+            Explore selected images and visuals from my field
+            experience and road trips.
+
+        </p>
+
+
+        <!-- ========================================= -->
+        <!-- GALLERY COLLECTIONS                       -->
+        <!-- ========================================= -->
+
+
+        <!-- ========================================= -->
+        <!-- 2026 PHOTOGRAPHS                          -->
+        <!-- ========================================= -->
+
+        <section class="gallery-year" id="gallery-2026">
+
+            <h2>2026</h2>
+
+            <div class="gallery-grid" id="photos-2026">
+
+                <!-- Photographs generated by JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- 2025 PHOTOGRAPHS                          -->
+        <!-- ========================================= -->
+
+        <section class="gallery-year" id="gallery-2025">
+
+            <h2>2025</h2>
+
+            <div class="gallery-grid" id="photos-2025">
+
+                <!-- Photographs generated by JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- 2024 PHOTOGRAPHS                          -->
+        <!-- ========================================= -->
+
+        <section class="gallery-year" id="gallery-2024">
+
+            <h2>2024</h2>
+
+            <div class="gallery-grid" id="photos-2024">
+
+                <!-- Photographs generated by JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- JavaScript disabled message -->
+
+        <noscript>
+
+            <p>
+                Please enable JavaScript to view the gallery.
+            </p>
+
+        </noscript>
+
+
+    </main>
+
+
+    <!-- ============================================= -->
+    <!-- ENLARGED PHOTOGRAPH LIGHTBOX                  -->
+    <!-- ============================================= -->
+
+    <dialog
+        class="gallery-lightbox"
+        id="gallery-lightbox"
+        aria-label="Enlarged photograph">
+
+
+        <!-- Photograph counter -->
+
+        <div class="lightbox-counter"
+             id="lightbox-counter">
+
+        </div>
+
+
+        <!-- Close button -->
+
+        <button
+            type="button"
+            class="lightbox-close"
+            id="lightbox-close"
+            aria-label="Close photograph"
+            autofocus>
+
+            &times;
+
+        </button>
+
+
+        <!-- Previous photograph -->
+
+        <button
+            type="button"
+            class="lightbox-arrow lightbox-prev"
+            id="lightbox-prev"
+            aria-label="Previous photograph">
+
+            &#10094;
+
+        </button>
+
+
+        <!-- Enlarged photograph -->
+
+        <figure class="lightbox-content">
+
+            <img
+                id="lightbox-image"
+                alt="">
+
+
+            <!-- Photograph caption -->
+
+            <figcaption
+                class="lightbox-caption"
+                id="lightbox-caption"
+                aria-live="polite">
+
+            </figcaption>
+
+
+        </figure>
+
+
+        <!-- Next photograph -->
+
+        <button
+            type="button"
+            class="lightbox-arrow lightbox-next"
+            id="lightbox-next"
+            aria-label="Next photograph">
+
+            &#10095;
+
+        </button>
+
+
+    </dialog>
+
+
+    <!-- ============================================= -->
+    <!-- WEBSITE FOOTER                                -->
+    <!-- ============================================= -->
+
+    <footer>
+
+
+        <!-- Back to top -->
+
+        <p>
+
+            <a href="#top">
+
+                Back to Top &uarr;
+
+            </a>
+
+        </p>
+
+
+        <!-- Copyright -->
+
+        <p>
+
+            &copy; 2027 Abraham Akuoko.
+            All rights reserved. East Lansing, Michigan, USA.
+
+        </p>
+
+
+    </footer>
+
+
+</body>
+
+</html>
